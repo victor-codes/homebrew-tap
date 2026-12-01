@@ -1,6 +1,6 @@
 cask "tab-switcher" do
-  version "1.2.0"
-  sha256 "66e08d401c07436991edce0d5433be6df4256f657442defed7a61f117a6274da"
+  version "1.2.1"
+  sha256 "5b78a5b01e390c629ed4181786c4ec2673e940e98e0b1a717149d75be97cf2ff"
 
   url "https://github.com/victor-codes/tab-switcher/releases/download/v#{version}/TabSwitcher-#{version}.zip"
   name "Tab Switcher"
